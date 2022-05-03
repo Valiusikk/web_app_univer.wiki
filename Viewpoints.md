@@ -1,7 +1,4 @@
 ## Entity Relationship Diagram
 
-
-![dbscheme](
-![image](https://user-images.githubusercontent.com/79274246/166430908-b700de9c-d55b-4f57-9162-2f055b9c945b.png)
-)
+![dbscheme](https://user-images.githubusercontent.com/79274246/166431001-fa43ea47-4a8c-460a-9c63-1fe7912a352a.png)
 
